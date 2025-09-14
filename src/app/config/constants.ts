@@ -4,5 +4,5 @@ import { Injectable } from '@angular/core';
   providedIn: 'root',
 })
 export class Constants {
-  public readonly API_ENDPOINT: string = 'http://10.34.10.157:4500';
+  public readonly API_ENDPOINT: string = 'http://localhost/tripbooking';
 }

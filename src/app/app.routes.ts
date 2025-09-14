@@ -6,5 +6,4 @@ export const routes: Routes = [
     {path: '', component: AsyncDemoComponent },
     {path: 'callapi', component: CallApiComponent }
     
-
 ];

@@ -1,6 +1,7 @@
 
+
 <button mat-raised-button color="primary" (click)="callApi()">Call API</button>
-<h2 *ngFor="let trip of this.trips">{{trip.name}}</h2>
+
 
 <mat-form-field appearance="outline" style="padding-left: 20px">
   <input matInput #keyword/>
@@ -11,3 +12,8 @@
   <input matInput #name/>
 </mat-form-field>
 <button mat-raised-button color="primary" (click)="findName(name)">FindName</button>
+<div *ngFor="let trip of trips" class="trip-card">
+    <h3 class="trip-name">{{ trip.name }}</h3>
+
+
+</div>

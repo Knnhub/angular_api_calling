@@ -16,7 +16,7 @@ export class Trip {
     return response as TripGetResponse[];
   }
 
-  public async getOneTrip(id: number): Promise<TripGetResponse | null> {
+   public async getOneTrip(id: number): Promise<TripGetResponse | null> {
     const url = `${this.constants.API_ENDPOINT}/trip/${id}`;
     const response = await lastValueFrom(this.http.get(url));
     return response as TripGetResponse;
@@ -29,5 +29,17 @@ export class Trip {
     );
     return response;
   }
+
+ public async getTripByName(name: string, options?: any) {
+    const url = this.constants.API_ENDPOINT + '/trip';
+    const response = await lastValueFrom(
+      this.http.get(url, {
+        params: {
+          name: name,
+        },
+      })
+    );
+    return response as TripGetResponse[];
+  }
 
 }
